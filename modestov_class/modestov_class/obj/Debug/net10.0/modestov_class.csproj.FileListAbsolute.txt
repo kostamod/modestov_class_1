@@ -1,0 +1,14 @@
+D:\vs\modestov_class\modestov_class\bin\Debug\net10.0\modestov_class.exe
+D:\vs\modestov_class\modestov_class\bin\Debug\net10.0\modestov_class.deps.json
+D:\vs\modestov_class\modestov_class\bin\Debug\net10.0\modestov_class.runtimeconfig.json
+D:\vs\modestov_class\modestov_class\bin\Debug\net10.0\modestov_class.dll
+D:\vs\modestov_class\modestov_class\bin\Debug\net10.0\modestov_class.pdb
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.GeneratedMSBuildEditorConfig.editorconfig
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.AssemblyInfoInputs.cache
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.AssemblyInfo.cs
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.csproj.CoreCompileInputs.cache
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.dll
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\refint\modestov_class.dll
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.pdb
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\modestov_class.genruntimeconfig.cache
+D:\vs\modestov_class\modestov_class\obj\Debug\net10.0\ref\modestov_class.dll
